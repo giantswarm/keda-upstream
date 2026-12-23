@@ -26,5 +26,5 @@ spec:
           cpu: {{ .Values.verticalPodAutoscaler.keda.cpu.minAllowed }}
           memory: {{ .Values.verticalPodAutoscaler.keda.memory.minAllowed }}
   updatePolicy:
-    updateMode: "Auto"
+    updateMode: "InPlaceOrRecreate"
 {{- end }}
