@@ -26,5 +26,5 @@ spec:
           cpu: {{ .Values.verticalPodAutoscaler.metricsApiServer.cpu.minAllowed }}
           memory: {{ .Values.verticalPodAutoscaler.metricsApiServer.memory.minAllowed }}
   updatePolicy:
-    updateMode: "Auto"
+    updateMode: "InPlaceOrRecreate"
 {{- end }}
